@@ -1,12 +1,4 @@
-# CyberEye 👁️
-
-**Un œil cybernétique vivant en fond d'écran, qui suit la souris.**
-
-CyberEye affiche un œil sombre, réaliste et entièrement dessiné par le code
-(aucune image, aucune vidéo) : il cligne comme un humain, dilate sa pupille,
-fait des micro-saccades et suit le curseur du regard. Le rendu est **rouge
-sombre sur fond noir**, sans texte ni décor : seul l'œil occupe le centre de
-l'écran.
+hiddeneye
 
 ![Aperçu](preview.png)
 
@@ -29,25 +21,6 @@ l'écran.
 - [Licence et crédits](#licence-et-crédits)
 
 ---
-
-## Fonctionnalités
-
-- **Œil procédural** : sclère, iris fibré, pupille, reflets cornéens, ombres
-  de paupières et halo — tout est généré au démarrage par NumPy.
-- **Regard qui suit la souris** : l'iris suit le curseur en temps réel, même
-  quand la fenêtre n'a pas le focus (position du curseur lue au niveau système).
-- **Clignements humains** : fermeture rapide (75–105 ms), maintien court,
-  ouverture plus lente (145–230 ms), doubles clignements occasionnels,
-  micro-saccades permanentes et pupille qui réagit à la vitesse du geste.
-- **Rendu épuré** : fond noir pur, aucun texte, aucun HUD — uniquement l'œil
-  rouge sombre, centré à l'écran.
-- **Mode fond d'écran** : s'intègre à la couche du bureau, sans voler le focus,
-  et se rabat automatiquement sur un calque au-dessus du bureau ou en plein
-  écran si le système ne le permet pas (voir [Dépannage](#dépannage)).
-- **Optimisé** : rendu mis en cache par niveaux, ~3,4 ms par image à 1600×900.
-
----
-
 ## Prérequis
 
 - **Windows 10 ou 11** (le mode fond d'écran est spécifique à Windows ; les
