@@ -253,7 +253,3 @@ Cybereye/
 
 ---
 
-## Licence et crédits
-
-Projet personnel distribué tel quel, à usage libre. Le rendu est original et
-ne dépend d'aucune ressource externe (aucune police, aucune image).
