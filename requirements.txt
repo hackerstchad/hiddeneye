@@ -1,0 +1,5 @@
+# CyberEye — dépendances
+# pygame-ce : la version communautaire de pygame (paquet « pygame » standard
+# n'a pas encore de wheel pour les Python récents). Elle s'importe `pygame`.
+pygame-ce>=2.5.2
+numpy>=1.26
